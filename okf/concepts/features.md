@@ -7,7 +7,7 @@ path: /features/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T01:33:26.356Z"
+  generated_at: "2026-12-06T06:30:56.464Z"
 ---
 ---
 title: "Features"
