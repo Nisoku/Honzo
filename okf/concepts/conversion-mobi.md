@@ -4,10 +4,10 @@ title: "MOBI Conversion"
 description: "Converting MOBI (Amazon Kindle) files to Honzo format"
 source: "https://nisoku.org/Honzo/conversion/mobi/"
 path: /conversion/mobi/
-updated: 2026-11-02
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-02T19:49:25.200Z"
+  generated_at: "2026-12-06T00:39:49.611Z"
 ---
 ---
 title: "MOBI Conversion"

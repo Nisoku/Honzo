@@ -4,10 +4,10 @@ title: Architecture
 description: "The Honzo workspace structure and crate design"
 source: "https://nisoku.org/Honzo/contributing/architecture/"
 path: /contributing/architecture/
-updated: 2026-11-02
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-02T19:49:25.198Z"
+  generated_at: "2026-12-06T00:39:49.608Z"
 ---
 ---
 title: "Architecture"

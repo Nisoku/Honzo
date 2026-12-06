@@ -4,10 +4,10 @@ title: Installation
 description: "Install Honzo on your platform"
 source: "https://nisoku.org/Honzo/getting-started/installation/"
 path: /getting-started/installation/
-updated: 2026-11-02
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-02T19:49:25.203Z"
+  generated_at: "2026-12-06T00:39:49.617Z"
 ---
 ---
 title: "Installation"

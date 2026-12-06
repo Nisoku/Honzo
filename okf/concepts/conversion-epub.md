@@ -4,10 +4,10 @@ title: "EPUB Conversion"
 description: "Converting EPUB 2/3 files to Honzo format"
 source: "https://nisoku.org/Honzo/conversion/epub/"
 path: /conversion/epub/
-updated: 2026-11-02
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-02T19:49:25.199Z"
+  generated_at: "2026-12-06T00:39:49.610Z"
 ---
 ---
 title: "EPUB Conversion"
