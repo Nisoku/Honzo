@@ -7,7 +7,7 @@ path: /conversion/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T00:39:49.610Z"
+  generated_at: "2026-12-06T01:33:26.354Z"
 ---
 ---
 title: "Conversion"
