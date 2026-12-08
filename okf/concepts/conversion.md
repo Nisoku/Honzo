@@ -4,10 +4,10 @@ title: Conversion
 description: "Convert existing ebook formats to Honzo"
 source: "https://nisoku.org/Honzo/conversion/"
 path: /conversion/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:30:56.462Z"
+  generated_at: "2026-12-08T07:32:52.070Z"
 ---
 ---
 title: "Conversion"

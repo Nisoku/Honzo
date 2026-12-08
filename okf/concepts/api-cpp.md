@@ -4,10 +4,10 @@ title: "C++ API Reference"
 description: "The C++ binding for Honzo via Diplomat"
 source: "https://nisoku.org/Honzo/api/cpp/"
 path: /api/cpp/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:30:56.457Z"
+  generated_at: "2026-12-08T07:32:52.066Z"
 ---
 ---
 title: "C++ API Reference"

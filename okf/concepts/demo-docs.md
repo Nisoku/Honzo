@@ -4,10 +4,10 @@ title: "Demo Apps"
 description: "Web-based demo applications for the Honzo ecosystem"
 source: "https://nisoku.org/Honzo/demo-docs/"
 path: /demo-docs/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:30:56.463Z"
+  generated_at: "2026-12-08T07:32:52.070Z"
 ---
 ---
 title: "Demo Apps"

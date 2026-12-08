@@ -4,10 +4,10 @@ title: "Layout Modes"
 description: "Reflowable, fixed, and scroll layout modes in Honzo"
 source: "https://nisoku.org/Honzo/format/layout/"
 path: /format/layout/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:30:56.467Z"
+  generated_at: "2026-12-08T07:32:52.073Z"
 ---
 ---
 title: "Layout Modes"
