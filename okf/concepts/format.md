@@ -4,10 +4,10 @@ title: "Format Specification"
 description: "Honzo binary format overview"
 source: "https://nisoku.org/Honzo/format/"
 path: /format/
-updated: 2026-12-08
+updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:32:52.073Z"
+  generated_at: "2026-12-17T09:10:33.784Z"
 ---
 ---
 title: "Format Specification"

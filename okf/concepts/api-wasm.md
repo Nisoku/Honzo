@@ -4,10 +4,10 @@ title: "WASM / TypeScript API Reference"
 description: "The TypeScript API for Honzo in browsers and Node.js via WebAssembly"
 source: "https://nisoku.org/Honzo/api/wasm/"
 path: /api/wasm/
-updated: 2026-12-08
+updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:32:52.067Z"
+  generated_at: "2026-12-17T09:10:33.776Z"
 ---
 ---
 title: "WASM / TypeScript API Reference"

@@ -4,10 +4,10 @@ title: Streaming
 description: "Pull-based chapter decoding for minimal memory usage"
 source: "https://nisoku.org/Honzo/features/streaming/"
 path: /features/streaming/
-updated: 2026-12-08
+updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:32:52.072Z"
+  generated_at: "2026-12-17T09:10:33.782Z"
 ---
 ---
 title: "Streaming"

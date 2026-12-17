@@ -4,10 +4,10 @@ title: "C API Reference"
 description: "The C binding for Honzo via Diplomat"
 source: "https://nisoku.org/Honzo/api/c/"
 path: /api/c/
-updated: 2026-12-08
+updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:32:52.065Z"
+  generated_at: "2026-12-17T09:10:33.774Z"
 ---
 ---
 title: "C API Reference"

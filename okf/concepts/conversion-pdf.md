@@ -4,10 +4,10 @@ title: "PDF Conversion"
 description: "Converting PDF files to Honzo format"
 source: "https://nisoku.org/Honzo/conversion/pdf/"
 path: /conversion/pdf/
-updated: 2026-12-08
+updated: 2026-12-17
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:32:52.070Z"
+  generated_at: "2026-12-17T09:10:33.780Z"
 ---
 ---
 title: "PDF Conversion"
